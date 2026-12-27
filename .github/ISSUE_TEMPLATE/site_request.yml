@@ -1,0 +1,21 @@
+name: Submit a Website to Test / Fix
+description: Suggest a real-world website for Oasis to test, fix, and add to the Oasis Web Directory
+labels: ["site-request"]
+body:
+  - type: input
+    id: site_url
+    attributes:
+      label: Website URL
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category (optional)
+      placeholder: Developer Tools, News, Web App, Design, Science, etc.
+  - type: textarea
+    id: notes
+    attributes:
+      label: What did you notice in Oasis?
+      description: Let us know if it already looks great or if a specific layout, script, or interaction needs fixing.

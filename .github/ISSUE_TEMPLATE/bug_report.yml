@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a rendering glitch, crash, CLI/SDK issue, or platform bug in Oasis
+labels: ["bug"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Target URL (if applicable)
+      placeholder: https://example.com
+  - type: input
+    id: oasis_version
+    attributes:
+      label: Oasis version
+      description: Output of `npx @oasiswww/browser --version`
+      placeholder: 0.1.0-prealpha.21
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS, CPU architecture & Node.js version
+      description: Output of `node -v && node -p "process.platform + '-' + process.arch"`
+      placeholder: v24.x, darwin-arm64 / linux-x64 / win32-x64 / win32-arm64
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce & what happened
+      description: Minimal command, HTML/CSS snippet, or code that triggers the issue, plus expected vs. actual behavior (screenshots welcome).
+    validations:
+      required: true

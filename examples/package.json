@@ -1,0 +1,18 @@
+{
+  "name": "oasis-ts-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Six runnable TypeScript examples for @oasiswww/browser — PDF generation, PNG/handle crops, portal automation, fail-closed SDL, zero-screenshot AI agent, and zero-polling reactive Oasis.run().",
+  "scripts": {
+    "pdf": "node --disable-warning=ExperimentalWarning --experimental-strip-types 01-invoice-pdf.ts",
+    "png": "node --disable-warning=ExperimentalWarning --experimental-strip-types 02-og-dashboard-png.ts",
+    "portal": "node --disable-warning=ExperimentalWarning --experimental-strip-types 03-portal-subroutine.ts",
+    "sdl": "node --disable-warning=ExperimentalWarning --experimental-strip-types 04-sdl-fail-closed.ts",
+    "ai": "node --disable-warning=ExperimentalWarning --experimental-strip-types 05-ai-agent-sdl.ts",
+    "reactive": "node --disable-warning=ExperimentalWarning --experimental-strip-types 06-reactive-watch.ts"
+  },
+  "dependencies": {
+    "@oasiswww/browser": "^0.1.0-prealpha.18"
+  }
+}

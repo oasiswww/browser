@@ -1,0 +1,16 @@
+name: Feature / Web API / Platform Request
+description: Request a Web standard API, SDK/MCP/Playwright feature, or new OS target
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like to see in Oasis?
+      description: Describe the use case, API, or platform you need.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context / workaround
+      description: Optional details on your workflow (Node SDK, CLI, MCP, Playwright bridge, Print Studio, etc.).

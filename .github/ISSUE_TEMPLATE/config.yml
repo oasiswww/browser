@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Oasis Developer Guide (6 Chapters)
+    url: https://www.oasiswww.com/guide/
+    about: Reactive Oasis.run(), Node SDK, Pools & SSRF, 24-tool MCP, Playwright & CLI
+  - name: Downloads, Executive Deck & Whitepapers
+    url: https://www.oasiswww.com/downloads/
+    about: PDF briefings, 10-plate monograph, starter kit & Print Studio specimens
+  - name: Oasis Web Directory (1,300+ Tested Sites)
+    url: https://www.oasiswww.com/live-web/
+    about: Browse live websites tested in Oasis
+  - name: Commercial Licensing & Direct Inquiries
+    url: https://www.oasiswww.com/contact/
+    about: Reach the Oasis team directly via email
