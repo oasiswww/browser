@@ -8,10 +8,12 @@ PLAIN-ENGLISH SUMMARY (non-binding; see full terms below):
   valid until the later of 12 months after that version's publication date or
   6 months after Oasis 1.0.0 GA (upgrading to newer Pre-1.0 builds resets the
   12-month window).
-- Proprietary binary: closed source; no redistribution, no reverse engineering,
-  no competing browser/layout engine development, no hosted browser/PDF/agent
-  or scraping-as-a-service resale, and no unauthorized mass scraping or
-  anti-bot circumvention.
+- Proprietary browser binary: closed source (the standalone VMPrint layout
+  engine is published separately as open source at
+  https://github.com/cosmiciron/vmprint/ under its own repository license); no
+  redistribution, no reverse engineering, no competing browser engine
+  development, no hosted browser/PDF/agent or scraping-as-a-service resale, and
+  no unauthorized mass scraping or anti-bot circumvention.
 - Patents reserved: no express or implied patent license across pending U.S.
   Patent Applications 64/012,540, 64/045,067, 64/099,276, 64/222,265,
   64/235,318, and 64/235,337.
@@ -23,10 +25,10 @@ PLAIN-ENGLISH SUMMARY (non-binding; see full terms below):
 ================================================================================
 
 This License governs your access to, download of, installation of, and use of
-any Pre-1.0 (0.x — Pre-Alpha, Alpha, or Beta) release of the Oasis browser, the
-VMPrint layout and simulation engine, and all related binaries, packages, tools,
-documentation, and materials made available by Cosmic Iron (collectively, the
-"Software").
+any Pre-1.0 (0.x — Pre-Alpha, Alpha, or Beta) release of the Oasis browser, its
+integrated web-layout and browser runtime, and all related binaries, packages,
+tools, documentation, and materials made available by Cosmic Iron under the
+Oasis distribution (collectively, the "Software").
 
 1. Ownership and Proprietary Rights.
    The Software is proprietary to Cosmic Iron. Cosmic Iron and its licensors
@@ -97,13 +99,15 @@ documentation, and materials made available by Cosmic Iron (collectively, the
    custom or air-gapped agency builds, SLAs, long-term support, or an express
    patent license — please contact Cosmic Iron at cosmic.iron@gmail.com.
 
-7. Third-Party Components.
-   The Software incorporates or is distributed with certain third-party open-
-   source software components and data assets governed by their own respective
-   licenses, as identified in THIRD_PARTY_NOTICES.txt. Nothing in this License
-   limits your rights under, or grants you rights that supersede, the terms of
-   any applicable third-party open-source license with respect to those
-   components alone.
+7. Open-Source & Third-Party Components.
+   The standalone VMPrint layout engine (https://github.com/cosmiciron/vmprint/)
+   is published separately as open-source software under its own repository
+   license. The Software also incorporates or is distributed with certain
+   third-party open-source software components and data assets governed by
+   their own respective licenses, as identified in THIRD_PARTY_NOTICES.txt.
+   Nothing in this License limits your rights under, or grants you rights that
+   supersede, the terms of any separate open-source license with respect to
+   those standalone or third-party components alone.
 
 8. Term and Termination.
    This License terminates automatically if you breach any of its terms, or
