@@ -13,8 +13,8 @@ PLAIN-ENGLISH SUMMARY (non-binding; see full terms below):
   or scraping-as-a-service resale, and no unauthorized mass scraping or
   anti-bot circumvention.
 - Patents reserved: no express or implied patent license across pending U.S.
-  Patent Applications 64/012,540, 64/045,067, 64/099,276, 64/222,265, and
-  64/235,318.
+  Patent Applications 64/012,540, 64/045,067, 64/099,276, 64/222,265,
+  64/235,318, and 64/235,337.
 - Planned 1.0 GA direction (informational): at 1.0 GA, Oasis intends to remain
   free for individual developers, end users, and small teams, with Commercial &
   Enterprise licenses for large organizations in production, AI infrastructure
@@ -84,9 +84,9 @@ documentation, and materials made available by Cosmic Iron (collectively, the
    Aspects of the Software, including VMPrint and Oasis technologies, are
    protected by pending patent applications owned by Cosmic Iron, including
    U.S. Provisional Patent Application Nos. 64/012,540, 64/045,067,
-   64/099,276, 64/222,265, and 64/235,318, as well as any continuations,
-   divisionals, non-provisional filings, and foreign counterparts claiming
-   priority thereto.
+   64/099,276, 64/222,265, 64/235,318, and 64/235,337, as well as any
+   continuations, divisionals, non-provisional filings, and foreign
+   counterparts claiming priority thereto.
    NOTHING IN THIS LICENSE, NOR ANY DOWNLOAD, USE, EXECUTION, OR ACCESS TO THE
    SOFTWARE OR ITS DOCUMENTATION, GRANTS ANY PATENT LICENSE — EXPRESS, IMPLIED,
    OR BY ESTOPPEL — TO ANY PATENT OR PATENT APPLICATION OF COSMIC IRON.

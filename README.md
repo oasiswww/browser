@@ -109,4 +109,4 @@ Oasis puts the entire Web Platform in portable JavaScript + a **1.01 MB** (Brotl
 
 ## License
 
-Oasis is free (`$0`) for everyone during Pre-1.0 (`0.x`) under the **Oasis Pre-1.0 Free Preview License** (PolyForm Free Trial / JetBrains EAP pattern — closed-source binary). See [`LICENSE`](./LICENSE) or https://www.oasiswww.com/license/ for full terms. Patent pending (five U.S. Provisional Applications: `64/012,540`; `64/045,067`; `64/099,276`; `64/222,265`; `64/235,318` — see https://www.oasiswww.com/patents/).
+Oasis is free (`$0`) for everyone during Pre-1.0 (`0.x`) under the **Oasis Pre-1.0 Free Preview License** (PolyForm Free Trial / JetBrains EAP pattern — closed-source binary). See [`LICENSE`](./LICENSE) or https://www.oasiswww.com/license/ for full terms. Patent pending (six U.S. Provisional Applications: `64/012,540`; `64/045,067`; `64/099,276`; `64/222,265`; `64/235,318`; `64/235,337` — see https://www.oasiswww.com/patents/).
