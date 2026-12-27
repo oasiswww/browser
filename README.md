@@ -15,6 +15,7 @@
   <a href="https://www.oasiswww.com/">Website</a> ·
   <a href="https://www.oasiswww.com/start/">Get Started</a> ·
   <a href="https://www.oasiswww.com/guide/">Developer Guide</a> ·
+  <a href="https://www.oasiswww.com/security/">Security &amp; Passport Office</a> ·
   <a href="https://www.oasiswww.com/gallery/">1:1 Chrome Gallery</a> ·
   <a href="https://www.oasiswww.com/live-web/">1,300+ Web Directory</a> ·
   <a href="https://www.oasiswww.com/downloads/">Downloads &amp; Whitepapers</a>
@@ -66,6 +67,9 @@ npx @oasiswww/browser mcp
 # Start a loopback CDP 1.3 server with all 22 Oasis.* spatial & pen methods
 npx @oasiswww/browser serve --port=9222
 
+# Launch with the experimental out-of-process Passport Office (revocable cookie & HTTP authority)
+npx @oasiswww/browser passport https://example.org/
+
 # Optional 25 KB drop-in Playwright bridge (keep unmodified playwright-core scripts)
 npm install @oasiswww/browser @oasiswww/playwright playwright-core
 ```
@@ -99,9 +103,10 @@ Oasis puts the entire Web Platform in portable JavaScript + a **1.01 MB** (Brotl
 
 - [`examples/`](./examples/) — **6 runnable TypeScript examples** (vector PDFs, OG/chart PNGs, no-API portal subroutine, fail-closed SDL, zero-screenshot AI agent, and zero-polling reactive `Oasis.run()`).
 - [`skills/`](./skills/) — Drop-in plain-text AI agent skills ([`oasis-browser/SKILL.md`](./skills/oasis-browser/SKILL.md) and [`oasis-photopea/SKILL.md`](./skills/oasis-photopea/SKILL.md)).
+- [`SECURITY.md`](./SECURITY.md) — Architectural security model (host OS confinement vs. Oasis web authority & Passport Office) and private vulnerability disclosure.
 - [Issues](https://github.com/oasiswww/browser/issues) — Report a bug, request a Web API/platform, or submit a website for the [Oasis Web Directory](https://www.oasiswww.com/live-web/).
 - [Discussions](https://github.com/oasiswww/browser/discussions) — Architecture Q&A, benchmarks, showcase projects, and feedback.
 
 ## License
 
-Oasis is free (`$0`) for everyone during Pre-1.0 (`0.x`) under the **Oasis Pre-1.0 Free Preview License** (PolyForm Free Trial / JetBrains EAP pattern — closed-source binary). See [`LICENSE`](./LICENSE) or https://www.oasiswww.com/license/ for full terms.
+Oasis is free (`$0`) for everyone during Pre-1.0 (`0.x`) under the **Oasis Pre-1.0 Free Preview License** (PolyForm Free Trial / JetBrains EAP pattern — closed-source binary). See [`LICENSE`](./LICENSE) or https://www.oasiswww.com/license/ for full terms. Patent pending (five U.S. Provisional Applications: `64/012,540`; `64/045,067`; `64/099,276`; `64/222,265`; `64/235,318` — see https://www.oasiswww.com/patents/).
