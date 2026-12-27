@@ -85,8 +85,8 @@ Oasis puts the entire Web Platform in portable JavaScript + a **1.01 MB** (Brotl
 | **macOS Apple Silicon** | `@oasiswww/browser-darwin-arm64` | Metal · IOSurface · CoreText · URLSession | Interactive GPU viewer (`show`/`hide`) + headless |
 | **Windows x64** | `@oasiswww/browser-win32-x64` | DXGI / D3D11 · DirectWrite · Direct2D · Rust HTTP/2 | Interactive GPU viewer (`show`/`hide`) + headless |
 | **Windows ARM64** | `@oasiswww/browser-win32-arm64` | Native ARM64 DXGI / DirectWrite / Direct2D | Interactive GPU viewer + headless (verified on Snapdragon X / Surface Pro 11) |
-| **Linux x64** | `@oasiswww/browser-linux-x64` | Pure-Rust `rustybuzz` · `tiny-skia` · `rustls` (`libc`-only) | Headless — bare `node:22-slim`, **zero `apt-get`** |
-| **Linux ARM64** | `@oasiswww/browser-linux-arm64` | Pure-Rust `rustybuzz` · `tiny-skia` · `rustls` (`libc`-only) | Headless — AWS Graviton / Docker / Pi, **zero `apt-get`** |
+| **Linux x64** | `@oasiswww/browser-linux-x64` | Pure-Rust `rustybuzz` · `tiny-skia` · `rustls` (`libc`-only) | Headless + inline terminal graphics (`show` / `show full` via Kitty/Sixel/ANSI) — bare `node:22-slim`, **zero `apt-get`** |
+| **Linux ARM64** | `@oasiswww/browser-linux-arm64` | Pure-Rust `rustybuzz` · `tiny-skia` · `rustls` (`libc`-only) | Headless + inline terminal graphics (Kitty/Sixel/ANSI) — AWS Graviton / Docker / Pi, **zero `apt-get`** |
 
 ---
 
@@ -95,7 +95,7 @@ Oasis puts the entire Web Platform in portable JavaScript + a **1.01 MB** (Brotl
 - **Standards & live Web:** **41,012 / 54,100** strict WPT passes (`81.08%` pixel-verified reftests), **96/100** Acid3, **141/141** Standards Atlas footholds, **1,295+** live HTTPS sites ([Web Directory](https://www.oasiswww.com/live-web/)), and **36** side-by-side Chrome 1:1 specimens ([Gallery](https://www.oasiswww.com/gallery/)).
 - **Physical memory vs. Chrome 159 (`1280×800` full render, macOS `phys_footprint`):** **241.1 MB** avg vs. Chrome’s **271.0 MB** (`−11.1%`). Headless mode cuts CPU **89×–195×** on animated pages.
 - **Footprint:** **~7.5 MB** first-time macOS wire (`27.5 MB` uncompressed / `5.80 MB` Brotli) vs. Chrome’s `2,375.9 MB` (`~86×` smaller).
-- **Current Pre-Alpha limits:** Not a full Chrome replacement yet — no video/audio codecs, WebGL, WebRTC, or DRM yet; macOS is Apple Silicon (`arm64`) only for now; Linux is headless-only.
+- **Current Pre-Alpha limits:** Not a full Chrome replacement yet — no video/audio codecs, WebGL, WebRTC, or DRM yet; macOS is Apple Silicon (`arm64`) only for now; Linux renders inline in the terminal (Kitty/Sixel/ANSI) rather than a desktop window.
 
 ---
 
